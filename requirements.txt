@@ -1,0 +1,6 @@
+groq
+python-dotenv>=1.0.0
+pandas>=2.2.0
+pydantic>=2.5.0
+textblob>=0.18.0
+colorama>=0.4.6

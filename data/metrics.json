@@ -1,0 +1,135 @@
+{
+  "metadata": {
+    "feature": "Smart Checkout v2.0",
+    "launch_date": "2026-04-01",
+    "observation_window": "2026-03-28 to 2026-04-07",
+    "notes": "Feature launched on Day 4 (April 1). Days 1-3 are pre-launch baseline."
+  },
+  "metrics": {
+    "signup_conversion_rate": {
+      "unit": "percent",
+      "description": "Percentage of visitors who complete signup",
+      "values": [
+        {"day": 1, "date": "2026-03-28", "value": 12.1},
+        {"day": 2, "date": "2026-03-29", "value": 12.4},
+        {"day": 3, "date": "2026-03-30", "value": 12.0},
+        {"day": 4, "date": "2026-04-01", "value": 13.8},
+        {"day": 5, "date": "2026-04-02", "value": 14.2},
+        {"day": 6, "date": "2026-04-03", "value": 13.5},
+        {"day": 7, "date": "2026-04-04", "value": 11.9},
+        {"day": 8, "date": "2026-04-05", "value": 10.3},
+        {"day": 9, "date": "2026-04-06", "value": 9.8},
+        {"day": 10, "date": "2026-04-07", "value": 10.1}
+      ]
+    },
+    "daily_active_users": {
+      "unit": "count",
+      "description": "Unique users active per day",
+      "values": [
+        {"day": 1, "date": "2026-03-28", "value": 45200},
+        {"day": 2, "date": "2026-03-29", "value": 44800},
+        {"day": 3, "date": "2026-03-30", "value": 45500},
+        {"day": 4, "date": "2026-04-01", "value": 48900},
+        {"day": 5, "date": "2026-04-02", "value": 52100},
+        {"day": 6, "date": "2026-04-03", "value": 53400},
+        {"day": 7, "date": "2026-04-04", "value": 51800},
+        {"day": 8, "date": "2026-04-05", "value": 50200},
+        {"day": 9, "date": "2026-04-06", "value": 49100},
+        {"day": 10, "date": "2026-04-07", "value": 48700}
+      ]
+    },
+    "d1_retention": {
+      "unit": "percent",
+      "description": "Percentage of new users returning after 1 day",
+      "values": [
+        {"day": 1, "date": "2026-03-28", "value": 42.5},
+        {"day": 2, "date": "2026-03-29", "value": 43.1},
+        {"day": 3, "date": "2026-03-30", "value": 42.8},
+        {"day": 4, "date": "2026-04-01", "value": 41.0},
+        {"day": 5, "date": "2026-04-02", "value": 38.7},
+        {"day": 6, "date": "2026-04-03", "value": 36.2},
+        {"day": 7, "date": "2026-04-04", "value": 35.8},
+        {"day": 8, "date": "2026-04-05", "value": 34.1},
+        {"day": 9, "date": "2026-04-06", "value": 35.5},
+        {"day": 10, "date": "2026-04-07", "value": 36.0}
+      ]
+    },
+    "crash_rate": {
+      "unit": "percent",
+      "description": "Percentage of sessions with a crash or fatal error",
+      "values": [
+        {"day": 1, "date": "2026-03-28", "value": 0.8},
+        {"day": 2, "date": "2026-03-29", "value": 0.7},
+        {"day": 3, "date": "2026-03-30", "value": 0.9},
+        {"day": 4, "date": "2026-04-01", "value": 1.1},
+        {"day": 5, "date": "2026-04-02", "value": 1.8},
+        {"day": 6, "date": "2026-04-03", "value": 2.9},
+        {"day": 7, "date": "2026-04-04", "value": 3.6},
+        {"day": 8, "date": "2026-04-05", "value": 3.2},
+        {"day": 9, "date": "2026-04-06", "value": 2.8},
+        {"day": 10, "date": "2026-04-07", "value": 2.5}
+      ]
+    },
+    "api_latency_p95": {
+      "unit": "milliseconds",
+      "description": "95th percentile API response time",
+      "values": [
+        {"day": 1, "date": "2026-03-28", "value": 180},
+        {"day": 2, "date": "2026-03-29", "value": 175},
+        {"day": 3, "date": "2026-03-30", "value": 182},
+        {"day": 4, "date": "2026-04-01", "value": 210},
+        {"day": 5, "date": "2026-04-02", "value": 245},
+        {"day": 6, "date": "2026-04-03", "value": 310},
+        {"day": 7, "date": "2026-04-04", "value": 420},
+        {"day": 8, "date": "2026-04-05", "value": 385},
+        {"day": 9, "date": "2026-04-06", "value": 350},
+        {"day": 10, "date": "2026-04-07", "value": 340}
+      ]
+    },
+    "payment_success_rate": {
+      "unit": "percent",
+      "description": "Percentage of payment transactions completed successfully",
+      "values": [
+        {"day": 1, "date": "2026-03-28", "value": 99.2},
+        {"day": 2, "date": "2026-03-29", "value": 99.4},
+        {"day": 3, "date": "2026-03-30", "value": 99.1},
+        {"day": 4, "date": "2026-04-01", "value": 98.5},
+        {"day": 5, "date": "2026-04-02", "value": 97.1},
+        {"day": 6, "date": "2026-04-03", "value": 95.8},
+        {"day": 7, "date": "2026-04-04", "value": 94.3},
+        {"day": 8, "date": "2026-04-05", "value": 95.0},
+        {"day": 9, "date": "2026-04-06", "value": 95.9},
+        {"day": 10, "date": "2026-04-07", "value": 96.2}
+      ]
+    },
+    "support_ticket_volume": {
+      "unit": "count",
+      "description": "Number of support tickets opened per day",
+      "values": [
+        {"day": 1, "date": "2026-03-28", "value": 32},
+        {"day": 2, "date": "2026-03-29", "value": 28},
+        {"day": 3, "date": "2026-03-30", "value": 35},
+        {"day": 4, "date": "2026-04-01", "value": 41},
+        {"day": 5, "date": "2026-04-02", "value": 67},
+        {"day": 6, "date": "2026-04-03", "value": 98},
+        {"day": 7, "date": "2026-04-04", "value": 124},
+        {"day": 8, "date": "2026-04-05", "value": 110},
+        {"day": 9, "date": "2026-04-06", "value": 95},
+        {"day": 10, "date": "2026-04-07", "value": 88}
+      ]
+    },
+    "feature_adoption_funnel": {
+      "unit": "percent",
+      "description": "Percentage of eligible users who completed the full Smart Checkout flow",
+      "values": [
+        {"day": 4, "date": "2026-04-01", "value": 18.2},
+        {"day": 5, "date": "2026-04-02", "value": 22.5},
+        {"day": 6, "date": "2026-04-03", "value": 24.1},
+        {"day": 7, "date": "2026-04-04", "value": 21.8},
+        {"day": 8, "date": "2026-04-05", "value": 19.4},
+        {"day": 9, "date": "2026-04-06", "value": 17.9},
+        {"day": 10, "date": "2026-04-07", "value": 17.2}
+      ]
+    }
+  }
+}
